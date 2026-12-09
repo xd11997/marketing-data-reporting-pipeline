@@ -1,4 +1,4 @@
-# Marketing Data Integration & Reporting Automation
+# Mid-Year Retail Campaign Reporting Automation
 
 **Python | Pandas | ETL | Data Reconciliation | Power BI | DAX**
 
