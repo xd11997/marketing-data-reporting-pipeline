@@ -2,6 +2,10 @@
 
 **Python | Pandas | ETL | Data Reconciliation | Power BI | DAX**
 
+A lightweight reporting infrastructure reconstructed from a real-world business scenario using simulated data.
+
+![Campaign Performance Dashboard](campaign_dashboard.png)
+
 ## 1. Business Problem
 
 This project is based on a real-world reporting workflow from my previous professional experience, reconstructed using simulated data.
@@ -82,8 +86,6 @@ Power BI serves as the reporting layer, providing reusable KPI definitions and i
 ## 4. Results & Deliverables
 
 ### Interactive Power BI Dashboard
-
-![Campaign Performance Dashboard](campaign_dashboard.png)
 
 The dashboard supports:
 
